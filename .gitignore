@@ -1,0 +1,10 @@
+# Build & IDE
+build/
+out/
+*.o
+*.elf
+*.hex
+.vscode/
+__pycache__/
+*.pyc
+.env
