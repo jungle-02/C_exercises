@@ -295,17 +295,3 @@ C_files/
 | `test5.cpp` | General / Exercises | 15 | entry: main() |
 | `test6.cpp` | General / Exercises | 45 | entry: main(); fn: kt, sapxep, thua |
 
-## Biên dịch, Chạy & Kiểm thử
-
-```bash
-gcc -std=c17 -O2 -Wall -Wextra -Wpedantic -Werror path/to/file.c -o build/app -lm
-./build/app
-```
-
-Kiểm tra bộ nhớ với AddressSanitizer + UndefinedBehaviorSanitizer:
-
-```bash
-gcc -std=c17 -g -O1 -fsanitize=address,undefined -fno-omit-frame-pointer path/to/file.c -o build/app_san
-./build/app_san
-```
-
