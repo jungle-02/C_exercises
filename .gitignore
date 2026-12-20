@@ -1,6 +1,8 @@
 # Build & IDE
 build/
 out/
+scripts/
+
 *.o
 *.elf
 *.hex

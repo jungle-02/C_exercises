@@ -1,297 +1,223 @@
 # C_files
 
-Kho lưu trữ mã nguồn, bài tập và các module thực hành ngôn ngữ **C** trên Ubuntu.
+> Tài liệu này được tạo tự động bởi `gen_readme.py` (cập nhật lúc: `2026-12-20 21:35`).
 
-## Tổng quan
+## 📊 Tổng quan
 
-| Chỉ số | Giá trị |
-| :--- | :--- |
-| Tổng số file mã nguồn | 97 |
-| Tổng số dòng (LOC) | 4508 |
-| Chuẩn biên dịch khuyến nghị | C11 / C17 (`-std=c17`) |
+- **Tổng số file mã nguồn:** 93
+- **Tổng số dòng code (LOC):** 4,770
 
-### Phân bổ theo chủ đề
+### Phân loại theo chủ đề
 
-| Nhóm chủ đề | Số file |
+| Chủ đề | Số lượng file |
 | :--- | :---: |
-| General / Exercises | 81 |
-| Strings & I/O | 12 |
-| Sorting & Searching | 2 |
-| Memory & Pointers | 1 |
-| Math & Numerical | 1 |
+| General / Exercises | 57 |
+| Strings & I/O | 25 |
+| Math & Numerical | 5 |
+| Sorting & Searching | 3 |
+| Memory & Pointers | 3 |
 
-## Cấu trúc thư mục
+## 📁 Cấu trúc thư mục
 
 ```text
 C_files/
 ├── .gitignore
-├── Bubblesort.c
-├── Cap_phat_dong.cpp
-├── Chuong_trinh_tam_giac.cpp
-├── Chuong_trinh_tam_giac.exe
-├── Con_tro.cpp
-├── Con_tro.exe
-├── Contro_capphatdong.cpp
-├── Controham_Hamcontro.cpp
-├── Controham_Hamcontro_lonxon.cpp
-├── Copy_chuoi.cpp
-├── dao_nguoc_chuoi.cpp
-├── dao_nguoc_chuoi.exe
-├── Dao_nguoc_mang.cpp
-├── Dao_nguoc_mang.exe
-├── Daonguoc_chuoi.cpp
-├── Doc_file.cpp
-├── Doc_filebin.cpp
-├── Dodaichuoi.cpp
-├── Doi_thap_phan_sang_nhi_phan.cpp
-├── Doi_thap_phan_sang_nhi_phan.exe
-├── Doixung_chuoi.cpp
-├── Ghi_file.cpp
-├── Ghi_file.txt
-├── Ghi_filebin.bin
-├── Ghi_filebin.cpp
-├── Giai_phuong_trinh_bac_hai.cpp
-├── Giai_phuong_trinh_bac_hai.exe
-├── Giai_phuong_trinh_bac_nhat.cpp
-├── Giai_phuong_trinh_bac_nhat.exe
-├── Giai_thua_bang_de_quy.cpp
-├── Giai_thua_bang_de_quy.exe
-├── Hello,_world.cpp
-├── Hoan_doi_a_va_b_(truyen_tham_chieu_&_truyen_tham_tri).cpp
-├── Hoan_doi_a_va_b_(truyen_tham_chieu_&_truyen_tham_tri).exe
-├── Hoan_doi_a_va_b_(truyen_tham_chieu___truyen_tham_tri).cpp
-├── Hoan_doi_a_va_b_(truyen_tham_chieu___truyen_tham_tri).exe
-├── Kiem_tra_ngay_thang_nam.cpp
-├── Kiem_tra_ngay_thang_nam.exe
-├── Kiem_tra_so_ngay_trong_thang.cpp
-├── Kiem_tra_so_ngay_trong_thang.exe
-├── Kiem_tra_so_nguyen_to.cpp
-├── Kiem_tra_so_nguyen_to.exe
-├── Kiem_tra_so_nho_hon_hoac_bang_20.cpp
-├── Kiem_tra_so_nho_hon_hoac_bang_20.exe
-├── Kiem_tra_tinh_chan_le.cpp
-├── Kiem_tra_tinh_chan_le.exe
+├── 0_Hello_world.c
+├── Binsearch_mang.c
+├── Binsearch_manglonxon.c
+├── BT_ASCII2kytu.c
+├── BT_bangmaASCII.c
+├── BT_boichungnhonhat.c
+├── BT_calc_a_mu_x.c
+├── BT_calc_giaithua.c
+├── BT_Calc_tamgiac.c
+├── BT_calc_tong.c
+├── BT_canchi_nam.c
+├── BT_Dec2bin.c
+├── BT_giaiPTbac1.c
+├── BT_giaiPTbac2.c
+├── BT_inASCII.c
+├── BT_kt_songuyento.c
+├── BT_ktchanle.c
+├── BT_ktsonguyen.c
+├── BT_lietke_songuyento.c
+├── BT_maxmin_3so.c
+├── BT_ngaythangnam.c
+├── BT_scp_nhohonn.c
+├── BT_solama2dec.c
+├── BT_songaycuathang.c
+├── BT_sosanhvoi20.c
+├── BT_tamgiacPascal.c
+├── BT_taomenu.c
+├── BT_two_sum.c
+├── BT_uocchunglonnhat.c
+├── BT_vehinhsao.c
+├── BT_xuat_0n.c
+├── BT_xuat_base.c
+├── BT_xuat_sizeof.c
+├── BT_xuat_sochan.c
+├── BT_xuat_sodoixung.c
+├── BT_xuat_sole.c
+├── BT_xuat_sotheodk.c
+├── BT_xuat_thutrongtuan.c
+├── Continue_goto_sole.c
+├── Contro_swap.c
+├── Dequy_Fibonacci.c
+├── Dequy_giaithua.c
+├── File_nhapxuat_mang.c
+├── File_nhapxuat_mang.txt
+├── File_nhapxuat_mang2.txt
+├── File_read.c
+├── File_write.c
+├── File_write.txt
+├── Filebin_quanlysv_struct.bin
+├── Filebin_quanlysv_struct.c
+├── Filebin_read.c
+├── Filebin_write.bin
+├── Filebin_write.c
 ├── lect10_pointer.pdf
-├── Liet_ke_so_nguyen_to.cpp
-├── Liet_ke_so_nguyen_to.exe
-├── Ma_tran_duong_cheo_lon_nhat.cpp
-├── Ma_tran_duong_cheo_lon_nhat.exe
-├── Ma_tran_nghich_dao.cpp
-├── Ma_tran_nghich_dao.exe
-├── Ma_tran_nghich_dao_new.cpp
-├── Malloc_free.cpp
-├── Malloc_free.exe
-├── Mang_2_chieu_(dem_hang_cot_co_snt_scp_lon_nhat).cpp
-├── Mang_2_chieu_(dem_hang_cot_co_snt_scp_lon_nhat).exe
-├── Mang_2_chieu_(duong_cheo_chinh).cpp
-├── Mang_2_chieu_(duong_cheo_chinh).exe
-├── Mang_2_chieu_(tao_mang).cpp
-├── Mang_2_chieu_(tao_mang).exe
-├── Mang_con.cpp
-├── Mangcon_lientiep.cpp
-├── Menu.cpp
-├── Menu.exe
-├── Menu_mang.cpp
-├── MergeTwoSortedLists.cpp
-├── MergeTwoSortedLists.exe
-├── Min_max_cua_day.cpp
-├── Min_max_cua_day.exe
-├── Ngaythangnam_union.cpp
-├── Nhapxuat_chuoi.cpp
-├── Nhapxuat_mang_file.cpp
-├── Nhapxuat_mang_file.txt
-├── Nhapxuat_mang_file2.txt
-├── Nhapxuat_struct_filebin.bin
-├── Nhapxuat_struct_filebin.cpp
-├── Noi_chuoi.cpp
-├── Phanso_struct.cpp
-├── Quanlysv_struct.cpp
+├── Malloc_base.c
+├── Malloc_mang.c
+├── Malloc_myfree_mymalloc.c
+├── Mang2chieu_duongcheolonnhat.c
+├── Mang2chieu_duongcheolonnhat2.c
+├── Mang2chieu_hangcot_sl_snt_scp.c
+├── Mang2chieu_nghichdao.c
+├── Mang2chieu_nghichdaogt.c
+├── Mang2chieu_taochucai.c
+├── Mang_bubblesort.c
+├── Mang_daonguoc.c
+├── Mang_gop2mangdasapxep.c
+├── Mang_gop2manglonxon_tangdan.c
+├── Mang_ktmangcon.c
+├── Mang_lonnhothu2.c
+├── Mang_mangconlientiep_thoadk.c
+├── Mang_maxmin.c
+├── Mang_menu.c
+├── Mang_sapxep.c
+├── Mang_tachmangtheodk.c
+├── Mang_tangchan_giamle.c
+├── Mang_tonggtphantu.c
+├── Mang_trungbinhcong.c
+├── Mang_uocchung.c
+├── Mang_xoachen_phantu.c
 ├── README.md
-├── Sap_xep_tang_giam_dan.cpp
-├── Sap_xep_tang_giam_dan.exe
-├── Sap_xep_tang_giam_mang.cpp
-├── Sap_xep_tang_giam_mang.exe
-├── Solama.cpp
-├── Solama.exe
-├── Sosanh_chuoi.cpp
-├── struct.cpp
-├── struct.exe
-├── Tach_mang.cpp
-├── Tam_giac_Pascal.cpp
-├── Tam_giac_Pascal.exe
-├── tempCodeRunnerFile.cpp
-├── tempCodeRunnerFile.exe
-├── test.cpp
-├── test.exe
-├── test1.cpp
-├── test1.exe
-├── test2.cpp
-├── test2.exe
-├── test3.cpp
-├── test3.exe
-├── test4.cpp
-├── test4.exe
-├── test5.cpp
-├── test5.exe
-├── test6.cpp
-├── test6.exe
-├── Thoidiem_struct.cpp
-├── Tim_boi_chung_nho_nhat.cpp
-├── Tim_boi_chung_nho_nhat.exe
-├── Tim_min_max.cpp
-├── Tim_min_max.exe
-├── Tim_phan_tu_nho_lon_thu_2_trong_mang.cpp
-├── Tim_uoc_chung_lon_nhat.cpp
-├── Tim_uoc_chung_lon_nhat.exe
-├── Timchuoi_chuoi.cpp
-├── Timkiemkytu_chuoi.cpp
-├── Tinh_a_mu_x.cpp
-├── Tinh_a_mu_x.exe
-├── Tinh_can_chi_theo_nam.cpp
-├── Tinh_can_chi_theo_nam.exe
-├── Tinh_giai_thua.cpp
-├── Tinh_giai_thua.exe
-├── Tinh_tong.cpp
-├── Tinh_tong.exe
-├── Tong_day_so_bat_ky_(mang_1_chieu).cpp
-├── Tong_day_so_bat_ky_(mang_1_chieu).exe
-├── Tron_tangdan_mang.cpp
-├── Trung_binh_cong_cua_day.cpp
-├── Trung_binh_cong_cua_day.exe
-├── Two_sum.cpp
-├── Two_sum.exe
-├── Uoc_chung_2_mang.cpp
-├── Uoc_chung_2_mang.exe
-├── Ve_hinh_sao.cpp
-├── Ve_hinh_sao.exe
-├── Viethoa_chudau_chuoi.cpp
-├── Viethoa_chuoi.cpp
-├── Xoa_chen_phan_tu_trong_mang.cpp
-├── Xoa_khoang_trang_thua_trong_chuoi.cpp
-├── Xoa_khoang_trang_thua_trong_chuoi.exe
-├── Xuat_day_so_chinh_phuong_nho_hon_n.cpp
-├── Xuat_day_so_chinh_phuong_nho_hon_n.exe
-├── Xuat_du_lieu.cpp
-├── Xuat_du_lieu.exe
-├── Xuat_ky_tu_ma_ASCII.cpp
-├── Xuat_ky_tu_ma_ASCII.exe
-├── Xuat_ra_so_tu_0_den_n.cpp
-├── Xuat_ra_so_tu_0_den_n.exe
-├── Xuat_ra_thu_trong_tuan.cpp
-├── Xuat_ra_thu_trong_tuan.exe
-├── Xuat_so_chan_chia_het_cho_3_va_so_nguyen_to_trong_day.cpp
-├── Xuat_so_chan_chia_het_cho_3_va_so_nguyen_to_trong_day.exe
-├── Xuat_so_chan_tu_0_den_n.cpp
-├── Xuat_so_chan_tu_0_den_n.exe
-├── Xuat_so_doi_xung_tu_0_den_n.cpp
-├── Xuat_so_doi_xung_tu_0_den_n.exe
-├── Xuat_so_Fibonacci_thu_n.cpp
-├── Xuat_so_Fibonacci_thu_n.exe
-├── Xuat_so_le_(continue_goto)(1).cpp
-├── Xuat_so_le_(continue_goto)(1).exe
-├── Xuat_so_le_(continue_goto).cpp
-└── Xuat_so_le_(continue_goto).exe
+├── String_copy.c
+├── String_daonguoc.c
+├── String_dodai.c
+├── String_ktdoixung.c
+├── String_mydaonguoc.c
+├── String_nhapxuat.c
+├── String_noichuoi.c
+├── String_sapxep_xoatrunglap.c
+├── String_sosanh.c
+├── String_timchuoi.c
+├── String_timkytutrongchuoi.c
+├── String_viethoa_thuong.c
+├── String_viethoachucaidau.c
+├── String_xoakhoangtrangthua.c
+├── Struct_base.c
+├── Struct_ngaythangnam.c
+├── Struct_phanso.c
+├── Struct_quanlysv.c
+├── Swap_thamchieu_thamtri.c
+└── Union_ngaythangnam.c
 ```
 
-## Danh mục module
+## 📝 Danh sách file mã nguồn
 
-| File | Chủ đề | LOC | Tóm tắt tự động |
-| --- | --- | --- | --- |
-| `Bubblesort.c` | Sorting & Searching | 43 | entry: main(); fn: nhapmang, xuatmang, swap |
-| `Cap_phat_dong.cpp` | General / Exercises | 19 | entry: main(); dynamic alloc |
-| `Chuong_trinh_tam_giac.cpp` | General / Exercises | 50 | entry: main() |
-| `Con_tro.cpp` | General / Exercises | 16 | entry: main(); fn: swap |
-| `Contro_capphatdong.cpp` | General / Exercises | 46 | entry: main(); dynamic alloc |
-| `Controham_Hamcontro.cpp` | General / Exercises | 107 | Ham tao mang -> con tro tro den mang vua tao |
-| `Controham_Hamcontro_lonxon.cpp` | General / Exercises | 147 | Y tuong: Gom (gia tri, vi tri) thanh 1 mang phu de sap xep va tim kiem |
-| `Copy_chuoi.cpp` | General / Exercises | 30 | entry: main(); fn: my_strcpy |
-| `Dao_nguoc_mang.cpp` | General / Exercises | 42 | entry: main(); fn: xuatMang, in_nguocMang, daonguoc_giatriMang |
-| `Daonguoc_chuoi.cpp` | General / Exercises | 27 | entry: main(); fn: my_strrev |
-| `Doc_file.cpp` | Strings & I/O | 23 | 1,2 - Tao, mo file |
-| `Doc_filebin.cpp` | Strings & I/O | 27 | Mo file |
-| `Dodaichuoi.cpp` | General / Exercises | 35 | entry: main(); fn: my_strlen, xoa_xuongdong |
-| `Doi_thap_phan_sang_nhi_phan.cpp` | General / Exercises | 19 | entry: main(); fn: doi_nhiphan |
-| `Doixung_chuoi.cpp` | General / Exercises | 35 | 1-> doi xung, 0->khong doi xung |
-| `Ghi_file.cpp` | Strings & I/O | 27 | 1 - Tao file |
-| `Ghi_filebin.cpp` | Strings & I/O | 32 | Tao, mo file |
-| `Giai_phuong_trinh_bac_hai.cpp` | General / Exercises | 46 | entry: main() |
-| `Giai_phuong_trinh_bac_nhat.cpp` | General / Exercises | 20 | entry: main() |
-| `Giai_thua_bang_de_quy.cpp` | General / Exercises | 14 | entry: main(); fn: giaithua |
-| `Hello,_world.cpp` | General / Exercises | 10 | Phan 1: Dinh kem cac thu vien |
-| `Hoan_doi_a_va_b_(truyen_tham_chieu_&_truyen_tham_tri).cpp` | General / Exercises | 21 | entry: main(); fn: swap_thamtri, swap_thamchieu |
-| `Hoan_doi_a_va_b_(truyen_tham_chieu___truyen_tham_tri).cpp` | General / Exercises | 21 | entry: main(); fn: swap_thamtri, swap_thamchieu |
-| `Kiem_tra_ngay_thang_nam.cpp` | General / Exercises | 63 | entry: main(); fn: so_ngay_trong_thang, ngay_trong_nam, doi_ngay |
-| `Kiem_tra_so_ngay_trong_thang.cpp` | General / Exercises | 35 | entry: main() |
-| `Kiem_tra_so_nguyen_to.cpp` | General / Exercises | 26 | entry: main(); fn: kiem_tra_SNT |
-| `Kiem_tra_so_nho_hon_hoac_bang_20.cpp` | General / Exercises | 13 | entry: main() |
-| `Kiem_tra_tinh_chan_le.cpp` | General / Exercises | 10 | entry: main() |
-| `Liet_ke_so_nguyen_to.cpp` | General / Exercises | 25 | entry: main(); fn: kt_snt |
-| `Ma_tran_duong_cheo_lon_nhat.cpp` | General / Exercises | 37 | entry: main(); fn: sapxep |
-| `Ma_tran_nghich_dao.cpp` | General / Exercises | 84 | entry: main(); fn: nhapmang, xuatmang, mtbo |
-| `Ma_tran_nghich_dao_new.cpp` | General / Exercises | 107 | entry: main(); fn: nhapmatran, xuatmatran, matran_dv |
-| `Malloc_free.cpp` | Memory & Pointers | 127 | Vung nho heap tinh mo phong bo nho cua he dieu hanh |
-| `Mang_2_chieu_(dem_hang_cot_co_snt_scp_lon_nhat).cpp` | General / Exercises | 123 | entry: main(); fn: nhapmang, xuatmang, kt_snt |
-| `Mang_2_chieu_(duong_cheo_chinh).cpp` | General / Exercises | 47 | entry: main(); fn: nhapmang, xuatmang, swap |
-| `Mang_2_chieu_(tao_mang).cpp` | General / Exercises | 33 | entry: main(); fn: ganmang, xuatmang |
-| `Mang_con.cpp` | General / Exercises | 56 | entry: main(); fn: nhapmang, xuatmang, kt_mangcon |
-| `Mangcon_lientiep.cpp` | General / Exercises | 172 | entry: main(); fn: nhapmang, xuatmang, mangcon_khonggiam |
-| `Menu.cpp` | General / Exercises | 12 | entry: main() |
-| `Menu_mang.cpp` | General / Exercises | 106 | entry: main(); fn: nhapmang, xuatmang, xoa_phantu_vt |
-| `MergeTwoSortedLists.cpp` | Sorting & Searching | 38 | Khoi tao 2 day khong giam |
-| `Min_max_cua_day.cpp` | General / Exercises | 30 | entry: main(); fn: tim_min, tim_max |
-| `Ngaythangnam_union.cpp` | Strings & I/O | 45 | entry: main() |
-| `Nhapxuat_chuoi.cpp` | General / Exercises | 20 | scanf("%s", ten); |
-| `Nhapxuat_mang_file.cpp` | Strings & I/O | 95 | entry: main(); fn: nhapMang, xuatMang, xuatFile |
-| `Nhapxuat_struct_filebin.cpp` | Strings & I/O | 374 | entry: main(); fn: xoaXuongDong, nhapSinhVien, inTieuDe |
-| `Noi_chuoi.cpp` | General / Exercises | 32 | entry: main(); fn: my_strcat |
-| `Phanso_struct.cpp` | Strings & I/O | 109 | entry: main(); fn: nhapPhanSo, printPhanSo, rutgon |
-| `Quanlysv_struct.cpp` | Strings & I/O | 308 | entry: main(); fn: xoaXuongDong, nhapSinhVien, inTieuDe |
-| `Sap_xep_tang_giam_dan.cpp` | General / Exercises | 52 | entry: main(); fn: swap, sapxeptang, sapxepgiam |
-| `Sap_xep_tang_giam_mang.cpp` | General / Exercises | 74 | entry: main(); fn: nhapmang, randommang, xuatmang |
-| `Solama.cpp` | General / Exercises | 32 | entry: main(); fn: convertRomanToDecimal |
-| `Sosanh_chuoi.cpp` | General / Exercises | 27 | entry: main(); fn: my_strcmp |
-| `Tach_mang.cpp` | General / Exercises | 76 | entry: main(); fn: nhapmang, xuatmang, ktdk |
-| `Tam_giac_Pascal.cpp` | General / Exercises | 37 | entry: main(); fn: giaithua, tohop, xuatmang |
-| `Thoidiem_struct.cpp` | Strings & I/O | 51 | entry: main(); fn: inputDate, printDate, checkNam_nhuan |
-| `Tim_boi_chung_nho_nhat.cpp` | General / Exercises | 20 | entry: main() |
-| `Tim_min_max.cpp` | General / Exercises | 16 | entry: main() |
-| `Tim_phan_tu_nho_lon_thu_2_trong_mang.cpp` | General / Exercises | 65 | entry: main(); fn: nhapmang, xuatmang, max2 |
-| `Tim_uoc_chung_lon_nhat.cpp` | General / Exercises | 20 | entry: main() |
-| `Timchuoi_chuoi.cpp` | General / Exercises | 49 | entry: main(); fn: xoaXuongDong |
-| `Timkiemkytu_chuoi.cpp` | General / Exercises | 28 | entry: main() |
-| `Tinh_a_mu_x.cpp` | General / Exercises | 15 | entry: main() |
-| `Tinh_can_chi_theo_nam.cpp` | General / Exercises | 83 | entry: main() |
-| `Tinh_giai_thua.cpp` | General / Exercises | 14 | entry: main() |
-| `Tinh_tong.cpp` | General / Exercises | 13 | entry: main() |
-| `Tong_day_so_bat_ky_(mang_1_chieu).cpp` | General / Exercises | 17 | entry: main() |
-| `Tron_tangdan_mang.cpp` | General / Exercises | 77 | entry: main(); fn: nhapmang, xuatmang, tangdan |
-| `Trung_binh_cong_cua_day.cpp` | General / Exercises | 39 | entry: main(); fn: tbc, tbc_soduong |
-| `Two_sum.cpp` | General / Exercises | 23 | entry: main() |
-| `Uoc_chung_2_mang.cpp` | General / Exercises | 43 | entry: main(); fn: xuatmang, mang, uocchung |
-| `Ve_hinh_sao.cpp` | General / Exercises | 41 | entry: main(); fn: inngang, indoc |
-| `Viethoa_chudau_chuoi.cpp` | General / Exercises | 26 | entry: main(); fn: my_strfsr |
-| `Viethoa_chuoi.cpp` | General / Exercises | 41 | entry: main(); fn: my_strupr, my_strlwr |
-| `Xoa_chen_phan_tu_trong_mang.cpp` | General / Exercises | 79 | entry: main(); fn: nhapmang, xuatmang, xoa_phantu_vt |
-| `Xoa_khoang_trang_thua_trong_chuoi.cpp` | General / Exercises | 26 | entry: main(); fn: rmsp |
-| `Xuat_day_so_chinh_phuong_nho_hon_n.cpp` | General / Exercises | 23 | entry: main(); fn: kiem_tra_SCP |
-| `Xuat_du_lieu.cpp` | General / Exercises | 13 | entry: main() |
-| `Xuat_ky_tu_ma_ASCII.cpp` | General / Exercises | 9 | entry: main() |
-| `Xuat_ra_so_tu_0_den_n.cpp` | General / Exercises | 10 | entry: main() |
-| `Xuat_ra_thu_trong_tuan.cpp` | General / Exercises | 33 | entry: main() |
-| `Xuat_so_Fibonacci_thu_n.cpp` | Math & Numerical | 19 | entry: main(); fn: F |
-| `Xuat_so_chan_chia_het_cho_3_va_so_nguyen_to_trong_day.cpp` | General / Exercises | 38 | entry: main(); fn: dieukien, dieukien_SNT |
-| `Xuat_so_chan_tu_0_den_n.cpp` | General / Exercises | 16 | entry: main() |
-| `Xuat_so_doi_xung_tu_0_den_n.cpp` | General / Exercises | 25 | entry: main(); fn: reverse_num |
-| `Xuat_so_le_(continue_goto)(1).cpp` | General / Exercises | 13 | entry: main() |
-| `Xuat_so_le_(continue_goto).cpp` | General / Exercises | 13 | entry: main() |
-| `dao_nguoc_chuoi.cpp` | General / Exercises | 28 | entry: main(); fn: Length |
-| `struct.cpp` | Strings & I/O | 18 | entry: main() |
-| `tempCodeRunnerFile.cpp` | Strings & I/O | 45 | entry: main(); fn: kt, sapxep, thua |
-| `test.cpp` | General / Exercises | 38 | Khoi tao 2 day khong giam |
-| `test1.cpp` | General / Exercises | 9 | entry: main() |
-| `test2.cpp` | General / Exercises | 8 | entry: main() |
-| `test3.cpp` | General / Exercises | 10 | entry: main() |
-| `test4.cpp` | General / Exercises | 12 | entry: main() |
-| `test5.cpp` | General / Exercises | 15 | entry: main() |
-| `test6.cpp` | General / Exercises | 45 | entry: main(); fn: kt, sapxep, thua |
-
+| File | Chủ đề | Dòng | Mô tả |
+| :--- | :--- | :---: | :--- |
+| `0_Hello_world.c` | General / Exercises | 12 | Chuong trinh Hello, World! |
+| `BT_ASCII2kytu.c` | General / Exercises | 15 | Nhap ma ASCII va tra ve ky tu |
+| `BT_Calc_tamgiac.c` | Math & Numerical | 57 | Chuong trinh kiem tra 3 diem(x,y,z) tao thanh tam giac hay khong(vuong, can, deu, thuong). Neu co, tinh chu vi va dien t... |
+| `BT_Dec2bin.c` | General / Exercises | 26 | Chuong trinh chuyen doi tu he thap phan sang nhi phan |
+| `BT_bangmaASCII.c` | General / Exercises | 11 | Chuong trinh xuat ra bang ma ASCII |
+| `BT_boichungnhonhat.c` | General / Exercises | 20 | entry: main() |
+| `BT_calc_a_mu_x.c` | Math & Numerical | 18 | Tinh a mu x |
+| `BT_calc_giaithua.c` | Math & Numerical | 17 | Tinh giai thua cua mot so nguyen |
+| `BT_calc_tong.c` | Math & Numerical | 16 | Tinh tong cua cac so tu 1 den n |
+| `BT_canchi_nam.c` | General / Exercises | 85 | Tinh can chi theo nam |
+| `BT_giaiPTbac1.c` | General / Exercises | 23 | Chuong trinh giai phuong trinh bac nhat ax + b = 0 |
+| `BT_giaiPTbac2.c` | General / Exercises | 37 | Chuong trinh giai phuong trinh bac 2 |
+| `BT_inASCII.c` | General / Exercises | 12 | In ra ma ASCII cua mot ky tu 'b' |
+| `BT_kt_songuyento.c` | General / Exercises | 31 | Chuong trinh kiem tra so nguyen to |
+| `BT_ktchanle.c` | General / Exercises | 12 | Chuong trinh kiem tra tinh chan/le |
+| `BT_ktsonguyen.c` | General / Exercises | 11 | Nhap vao so nguyen n va kiem tra xem n co nam trong khoang (0,100) hay khong |
+| `BT_lietke_songuyento.c` | General / Exercises | 30 | Chuong trinh liet ke tat ca cac so nguyen to nho hon n |
+| `BT_maxmin_3so.c` | General / Exercises | 18 | Tim gia tri lon nhat va nho nhat trong 3 so nguyen |
+| `BT_ngaythangnam.c` | General / Exercises | 123 | Chuong trinh kiem tra nam nhuan hay khong. Kiem tra ngay nhap vao la ngay thu may trong nam. In ra ngay truoc va ngay sa... |
+| `BT_scp_nhohonn.c` | General / Exercises | 25 | Xuat day so chinh phuong nho hon n |
+| `BT_solama2dec.c` | General / Exercises | 34 | Chuyen so La Ma sang so thap phan |
+| `BT_songaycuathang.c` | General / Exercises | 39 | Chuong trinh tra ve so ngay cua thang |
+| `BT_sosanhvoi20.c` | General / Exercises | 16 | Chuong trinh kiem tra so nho hon hoac bang 20 |
+| `BT_tamgiacPascal.c` | General / Exercises | 39 | Ve tam giac Pascal |
+| `BT_taomenu.c` | General / Exercises | 14 | Tao menu don gian chon lua chon |
+| `BT_two_sum.c` | General / Exercises | 25 | Tim cap so trong mang co tong bang gia tri cho truoc |
+| `BT_uocchunglonnhat.c` | General / Exercises | 22 | Tim uoc chung lon nhat cua hai so nguyen |
+| `BT_vehinhsao.c` | General / Exercises | 44 | Ve hinh sao |
+| `BT_xuat_0n.c` | General / Exercises | 13 | Xuat ra cac so tu 0 den n |
+| `BT_xuat_base.c` | General / Exercises | 13 | In ra cac so tu 0 den 100, nhung chi in ra cac so nho hon hoac bang 10 |
+| `BT_xuat_sizeof.c` | General / Exercises | 18 | In ra kich thuoc cua cac kieu du lieu trong C |
+| `BT_xuat_sochan.c` | General / Exercises | 18 | Xuat so chan trong doan [0;n] |
+| `BT_xuat_sodoixung.c` | General / Exercises | 28 | Xuat day so doi xung tu 0 den n |
+| `BT_xuat_sole.c` | General / Exercises | 15 | In ra cac so le tu 0 den 100 |
+| `BT_xuat_sotheodk.c` | General / Exercises | 41 | Xuat so chan chia het cho 3 va so nguyen to trong day |
+| `BT_xuat_thutrongtuan.c` | General / Exercises | 35 | Xuat ra thu trong tuan |
+| `Binsearch_mang.c` | Sorting & Searching | 119 | Tim kiem nhi phan trong mang da sap xep |
+| `Binsearch_manglonxon.c` | Sorting & Searching | 161 | Chuong trinh cho vao 1 mang cac phan tu bat ky lon xon. Yeu cau: Sap xep lai mang theo chieu tang/giam dan nhung van luu... |
+| `Continue_goto_sole.c` | General / Exercises | 15 | Xuat so le trong doan [1;n] bang continue va goto |
+| `Contro_swap.c` | General / Exercises | 18 | Chuong trinh hoan doi 2 so dung con tro |
+| `Dequy_Fibonacci.c` | Math & Numerical | 20 | Xuat so Fibonacci thu n bang de quy |
+| `Dequy_giaithua.c` | General / Exercises | 21 | Chuong trinh tinh giai thua bang de quy |
+| `File_nhapxuat_mang.c` | Strings & I/O | 98 | Nhap mang tu terminal va xuat ra file .txt. Nhap du lieu tu file .txt va xuat ra terminal |
+| `File_read.c` | Strings & I/O | 25 | Doc noi dung file .txt va xuat ra terminal |
+| `File_write.c` | Strings & I/O | 29 | Ghi noi dung vao file .txt nhap tu terminal |
+| `Filebin_quanlysv_struct.c` | Strings & I/O | 376 | Quan ly sinh vien bo sung them nhap tu/xuat ra file .bin |
+| `Filebin_read.c` | Strings & I/O | 29 | Doc noi dung file .bin(ngay, thang, nam) va xuat ra terminal |
+| `Filebin_write.c` | Strings & I/O | 35 | Ghi noi dung(ngay, thang, nam) vao file .bin |
+| `Malloc_base.c` | Memory & Pointers | 23 | Chuong trinh cap phat dong o vung Heap trong RAM |
+| `Malloc_mang.c` | Memory & Pointers | 49 | Chuong trinh cap phat bo nho dong cho mang cac phan tu bang ham malloc. Sau do thay doi kich co cua mang bang ham reallo... |
+| `Malloc_myfree_mymalloc.c` | Memory & Pointers | 134 | Tu viet lai ham malloc va free |
+| `Mang2chieu_duongcheolonnhat.c` | General / Exercises | 55 | Chuong trinh tim phan tu lon nhat cua moi hang, sau do gan len phan tu tren duong cheo |
+| `Mang2chieu_duongcheolonnhat2.c` | General / Exercises | 49 | Chon phan tu lon nhat cua hang xep tren duong cheo chinh |
+| `Mang2chieu_hangcot_sl_snt_scp.c` | General / Exercises | 131 | Tim hang/cot co so luong so nguyen to/so chinh phuong lon nhat |
+| `Mang2chieu_nghichdao.c` | General / Exercises | 111 | Chuong trinh tinh ma tran nghich dao |
+| `Mang2chieu_nghichdaogt.c` | General / Exercises | 90 | Chuong trinh tinh ma tran nghich dao theo giai tich |
+| `Mang2chieu_taochucai.c` | General / Exercises | 38 | Tao ma tran m x n voi cac phan tu la chu cai tu a den z |
+| `Mang_bubblesort.c` | Sorting & Searching | 51 | Chuong trinh sap xep tang dan bang thuat toan Bubble Sort |
+| `Mang_daonguoc.c` | General / Exercises | 49 | Chuong trinh dao nguoc 1 mang dung 2 phuong phap: in nguoc va dao gia tri thuc |
+| `Mang_gop2mangdasapxep.c` | General / Exercises | 38 | Khoi tao 2 day khong giam |
+| `Mang_gop2manglonxon_tangdan.c` | General / Exercises | 80 | Chuong trinh nhap vao 2 mang a, b bat ky lon xon. Sau do xep 2 mang nay tang dan va gom vao mang c tang dan |
+| `Mang_ktmangcon.c` | General / Exercises | 56 | entry: main(); fn: nhapmang, xuatmang, kt_mangcon |
+| `Mang_lonnhothu2.c` | General / Exercises | 67 | Tim phan tu nho nhat va lon nhat thu 2 trong mang |
+| `Mang_mangconlientiep_thoadk.c` | General / Exercises | 174 | Tim cac mang con lien tiep thoa dieu kien |
+| `Mang_maxmin.c` | General / Exercises | 33 | Tim gia tri lon nhat va nho nhat cua day so |
+| `Mang_menu.c` | General / Exercises | 108 | Menu chon ham thao tac trong mang |
+| `Mang_sapxep.c` | General / Exercises | 54 | Sap xep mang |
+| `Mang_tachmangtheodk.c` | General / Exercises | 81 | Tach mang thanh 2 mang con theo dieu kien chon tu menu. 1. Chan/le 2. Am/duong 3. So nguyen to/Hop so |
+| `Mang_tangchan_giamle.c` | General / Exercises | 78 | Tach mang thanh 2 mang con chan va le. Sap xep mang chan tang dan va mang le giam dan |
+| `Mang_tonggtphantu.c` | General / Exercises | 19 | Tinh tong gia tri cac phan tu trong mang |
+| `Mang_trungbinhcong.c` | General / Exercises | 42 | Tinh trung binh cong cua day so va trung binh cong cua cac phan tu duong |
+| `Mang_uocchung.c` | General / Exercises | 51 | Tim tat ca cac uoc so cua hai so. Sau do tim uoc chung cua hai mang |
+| `Mang_xoachen_phantu.c` | General / Exercises | 81 | Xoa (theo vi tri hoac gia tri) va chen phan tu trong mang |
+| `String_copy.c` | Strings & I/O | 33 | Copy chuoi dung ham strcpy |
+| `String_daonguoc.c` | Strings & I/O | 30 | Chuong trinh dao nguoc chuoi dung ham strrev |
+| `String_dodai.c` | Strings & I/O | 38 | Chuong trinh do do dai chuoi bang ham strlen |
+| `String_ktdoixung.c` | Strings & I/O | 40 | Chuong trinh kiem tra chuoi doi xung |
+| `String_mydaonguoc.c` | Strings & I/O | 37 | Chuong trinh dao nguoc chuoi bang ham tu viet |
+| `String_nhapxuat.c` | Strings & I/O | 22 | Nhap va xuat chuoi trong C va cac luu y khi su dung |
+| `String_noichuoi.c` | Strings & I/O | 32 | Noi chuoi bang ham strcat |
+| `String_sapxep_xoatrunglap.c` | Strings & I/O | 59 | Chuong trinh nhan vao chuoi gom so va chu cai. Sau do, sap xep cac ky tu tang dan va xoa cac ky tu trung lap. |
+| `String_sosanh.c` | Strings & I/O | 29 | So sanh hai chuoi dung ham strcmp |
+| `String_timchuoi.c` | Strings & I/O | 51 | Tim chuoi con trong chuoi bang ham strstr |
+| `String_timkytutrongchuoi.c` | Strings & I/O | 30 | Tim kiem ky tu trong chuoi bang ham strchr |
+| `String_viethoa_thuong.c` | Strings & I/O | 43 | Viet hoa/thuong toan bo chuoi bang ham strupr/strlwr |
+| `String_viethoachucaidau.c` | Strings & I/O | 28 | Viet hoa chu cai dau tien cua moi tu trong chuoi bang ham strfsr |
+| `String_xoakhoangtrangthua.c` | Strings & I/O | 28 | Xoa khoang trang thua trong chuoi |
+| `Struct_base.c` | Strings & I/O | 21 | Khai bao va su dung struct |
+| `Struct_ngaythangnam.c` | Strings & I/O | 52 | Su dung struct de quan ly thoi diem |
+| `Struct_phanso.c` | Strings & I/O | 111 | Tinh toan phan so su dung struct |
+| `Struct_quanlysv.c` | Strings & I/O | 309 | Quan ly sinh vien bang struct va tao menu voi cac chuc nang co ban |
+| `Swap_thamchieu_thamtri.c` | General / Exercises | 28 | Chuong trinh hoan doi gia tri a va b So sanh su khac nhau giua truyen tham tri va truyen tham chieu |
+| `Union_ngaythangnam.c` | Strings & I/O | 48 | Su dung union va struct de luu thong tin ngay thang nam. So sanh su khac nhau giua union va struct |
