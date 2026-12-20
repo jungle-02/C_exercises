@@ -10,7 +10,6 @@ Mỗi file đều có phần chú thích ngắn ở đầu mô tả mục đích
 
 - [Tổng quan](#tổng-quan)
 - [Danh sách file mã nguồn](#danh-sách-file-mã-nguồn)
-- [Cách biên dịch và chạy](#cách-biên-dịch-và-chạy)
 
 ## Tổng quan
 
