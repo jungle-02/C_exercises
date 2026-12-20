@@ -1,3 +1,4 @@
+/** Tim boi chung nho nhat cua hai so nguyen duong bang cach lay tich 2 so chia cho UCLN*/
 #include <stdio.h>
 int main(){
 	int a,b;

@@ -1,3 +1,5 @@
+/* Chuong trinh kiem tra xem mot mang co phai la mang con cua mot mang khac hay khong */
+
 #include <stdio.h>
 
 int a[100],b[100];

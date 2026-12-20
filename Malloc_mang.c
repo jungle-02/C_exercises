@@ -1,5 +1,5 @@
-/*Chuong trinh cap phat bo nho dong cho mang cac phan tu bang ham malloc. 
-Sau do thay doi kich co cua mang bang ham realloc*/
+/* Chuong trinh cap phat bo nho dong cho mang cac phan tu bang ham malloc. 
+Sau do thay doi kich co cua mang bang ham realloc */
 
 #include <stdio.h>
 #include <stdlib.h>
